@@ -1,2 +1,2 @@
-# Anchor then Polish for Low light Enhancement
-Offical PyTorch implementation for "Anchor then Polish for Low light Enhancement". The code will be open-sourced after the paper is published.
+# When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement
+Offical PyTorch implementation for "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement". Training and inference code, along with model checkpoints, will be released soon.
