@@ -1,7 +1,7 @@
 <h1 align="center">[AAAI 2027] When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement</h1>
 
 <p align="center">
-  Official PyTorch implementation for "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement". Training and inference code, along with model checkpoints, will be released soon.
+  Official PyTorch implementation for "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement".
 </p>
 
 <p align="center">
