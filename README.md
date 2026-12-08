@@ -1,6 +1,8 @@
-Official PyTorch implementation for "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement". Training and inference code, along with model checkpoints, will be released soon.
-
 <h1 align="center">[AAAI 2027] When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement</h1>
+
+<p align="center">
+  Official PyTorch implementation for "When Easy Errors Dominate: Priority Imbalance in Low-Light Enhancement". Training and inference code, along with model checkpoints, will be released soon.
+</p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=e5P7Qc4AAAAJ">Tianle Du</a><sup>†</sup>&emsp;
@@ -13,8 +15,8 @@ Official PyTorch implementation for "When Easy Errors Dominate: Priority Imbalan
 
 ## 📢 News
 
-- 📄 **[2026.03.15]** The initial version of **ATP** is released on [arXiv](https://arxiv.org/abs/2603.15472).
 - 🎉 **[2026.12.02]** Our improved version of the paper is accepted by **AAAI 2027**!
+- 📄 **[2026.03.15]** The initial version of **ATP** is released on [arXiv](https://arxiv.org/abs/2603.15472).
 
 ## 📝 TODO
 
